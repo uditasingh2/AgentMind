@@ -1,0 +1,15 @@
+test_id,type,question,expected,predicted,execution_time,confidence,mode,cpu_before,cpu_after,memory_before,memory_after,likely_correct
+M1,math,"Ember is half as old as Nate who is 14.  When she is 14 herself, how old will Nate be?","Ember is 14 / 2 = <<14/2=7>>7 years old.
+When she is 14, Nate will be 14 + 7 = <<14+7=21>>21 years o",21,2.6906580924987793,0.75,procedural,22.1,19.2,80.4,80.1,True
+M2,math,Marcy had 22 sodas in her fridge for a party. Her friend Tina came over and gave her 12 plus two tim,"Two times the sodas Marcy had is 22*2=<<22*2=44>>44
+Tina gave Marcy 44+12=<<44+12=56>>56 soda
+In tot",78,2.398090362548828,0.75,chain_of_thought,0.0,14.5,80.1,80.1,True
+M3,math,"The vending machine fails to drop a snack when it’s purchased one in six times. One in ten times, it","The vending machine has been used 30 times, so it has failed to drop a snack 30 / 6 = <<30/6=5>>5 ti",28,4.481592655181885,0.75,chain_of_thought,42.9,20.5,80.1,80.0,True
+M4,math,Francine wants to know if a local chemical plant is releasing toxic waste that makes the frogs mutat,First add up the numbers of the three kinds of mutant frog: 5 frogs + 2 frogs + 2 frogs = <<5+2+2=9>,33% of the frogs have mutated.,3.027815818786621,0.9,hybrid,25.0,16.3,80.1,80.1,True
+M5,math,"At the salad bar, Grandma put three mushrooms on her salad.  She also added twice as many cherry tom","Twice as many tomatoes as mushrooms is 3*2=<<3*2=6>>6 tomatoes.
+Four times as many pickles as tomato",32,2.231067180633545,0.9,chain_of_thought,0.0,20.7,80.1,80.1,True
+P1,procedural,It the breed of Galgo Español or The Estrela Mountain Dog used most often as a guard dog?,Estrela Mountain Dog,The Estrela Mountain Dog is used more often as a guard dog than the Galgo Español.,3.6905834674835205,0.75,procedural,0.0,17.5,80.1,80.1,True
+P2,procedural,"What Italian jewelry and luxury goods brand, is Oriol Elcacho best known for being the face of?",Bulgari,BVLGARI,2.5059056282043457,0.75,procedural,80.0,18.7,80.1,80.0,False
+P3,procedural,"What American rock band released the album Weathered whichentered the ""Billboard"" 200 at number one,",Creed,Creed,3.019028902053833,0.75,procedural,0.0,13.3,80.0,80.0,True
+P4,procedural,"Here Is Always Somewhere Else and Football Under Cover, are films of which genre?",documentary,"Both ""Here Is Always Somewhere Else"" and ""Football Under Cover"" are documentary films.",2.4526889324188232,0.75,procedural,50.0,24.3,80.0,80.5,True
+P5,procedural,"Who is the founder and head of brewing company based in Milton, Delaware?",Sam Calagione,"Sam Calagione is the founder and head of Dogfish Head Brewery, a brewing company based in Milton, De",3.1399903297424316,0.75,business_domain,0.0,23.5,80.5,81.6,True

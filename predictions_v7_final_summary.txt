@@ -1,0 +1,26 @@
+AGENTIC AI REASONING SYSTEM - SUMMARY REPORT
+======================================================================
+
+Generated: 2025-10-08 20:24:02
+Input File: ..\dataset\test.csv
+Output File: predictions_v7_final.csv
+
+Total Problems: 96
+Processing Time: 1062.5s
+Average Time: 11.07s per problem
+
+Confidence Distribution:
+  High (>80%): 14 (14.6%)
+  Medium (60-80%): 82 (85.4%)
+  Low (<60%): 0 (0.0%)
+  Average Confidence: 73.5%
+
+
+Problem Breakdown by Topic:
+  Spatial reasoning: 24
+  Optimization of actions and planning: 21
+  Operation of mechanisms: 16
+  Sequence solving: 15
+  Lateral thinking: 9
+  Classic riddles: 8
+  Logical traps: 3

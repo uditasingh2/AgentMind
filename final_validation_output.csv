@@ -1,0 +1,4 @@
+id,question,predicted_answer,confidence,reasoning_trace,domain
+final_test_1,Calculate the area of a rectangle with length 15 meters and width 8 meters.,Test answer 1,0.0,Final test reasoning for math problem,math
+final_test_2,"If a train travels 120 miles in 2 hours, what is its average speed?",Test answer 2,0.0,Final test reasoning for math problem,math
+final_test_3,40% of 50 students have puppies. How many students have puppies?,Test answer 3,0.0,Final test reasoning for math problem,math

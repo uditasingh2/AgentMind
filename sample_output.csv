@@ -1,0 +1,2 @@
+id,question,predicted_answer,confidence,reasoning_trace,domain
+test_1,Sample math question,42,0.95,Step 1: ... Step 2: ...,math

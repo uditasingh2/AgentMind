@@ -1,0 +1,494 @@
+"problem","reasoning","steps","answer"
+"Were Scott Derrickson and Ed Wood of the same nationality?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?","QUESTION ANALYSIS: The question asks for the specific government position held by the actress who portrayed Corliss Archer in the film *Kiss and Tell*.
+
+KEY FACTS:
+1. The film *Kiss and Tell* (1945) is mentioned.
+2. The name ""Shirley Temple"" appears twice in the context, indicating she is likely ...","1","Shirley Temple, who portrayed Corliss Archer in Kiss and Tell, held the government position of U.S. Ambassador to Ghana and later U.S. Ambassador to Czechoslovakia."
+"What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?","QUESTION ANALYSIS: The question asks for the title of a science fantasy young adult series that is narrated in the first person and has a set of companion books that tell the stories of enslaved worlds and alien species.
+
+KEY FACTS:
+1. The series is science fantasy and young adult.
+2. It is narra...","1","The science fantasy young adult series is ""Animorphs,"" with ""The Hork-Bajir Chronicles"" as one of its companion books."
+"Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?","QUESTION ANALYSIS: The question is asking whether the Laleli Mosque and Esma Sultan Mansion are located in the same neighborhood.
+
+KEY FACTS:
+1. Both the Laleli Mosque and Esma Sultan Mansion are mentioned in the same sentence (sent_id: 0), suggesting they are related in some way.
+2. The names ""L...","1","The provided supporting facts are insufficient to determine whether the Laleli Mosque and Esma Sultan Mansion are located in the same neighborhood. Additional information about their exact locations is required."
+"The director of the romantic comedy ""Big Stone Gap"" is based in what New York city?","QUESTION ANALYSIS: The question asks for the specific New York city where the director of the romantic comedy ""Big Stone Gap"" is based.
+
+KEY FACTS:
+1. The title ""Big Stone Gap (film)"" is mentioned, indicating the film in question.
+2. The name ""Adriana Trigiani"" is associated with the film, likely...","1","Adriana Trigiani, the director of ""Big Stone Gap,"" is based in New York City, New York."
+"2014 S/S is the debut album of a South Korean boy group that was formed by who?","QUESTION ANALYSIS: The question is asking about the formation of a South Korean boy group whose debut album is titled ""2014 S/S."" Specifically, it seeks the name of the entity or company that formed this group.
+
+KEY FACTS:
+1. The debut album is titled ""2014 S/S.""
+2. The group is a South Korean bo...","1","YG Entertainment"
+"Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?","QUESTION ANALYSIS: The question seeks to identify an individual known by the stage name ""Aladin"" who worked as a consultant to help organizations improve their performance.
+
+KEY FACTS:
+1. The provided context mentions ""Eenasul Fateh"" and ""Management consulting.""
+2. The stage name ""Aladin"" is not ...","1","Eenasul Fateh"
+"The arena where the Lewiston Maineiacs played their home games can seat how many people?","QUESTION ANALYSIS: The question is asking for the seating capacity of the arena where the Lewiston Maineiacs played their home games.
+
+KEY FACTS:
+1. The Lewiston Maineiacs played their home games at the Androscoggin Bank Colisée (as indicated by the title in the supporting facts).
+2. The Androsco...","1","The Androscoggin Bank Colisée, where the Lewiston Maineiacs played their home games, has a seating capacity of 3,700 people."
+"Who is older, Annie Morton or Terry Richardson?","QUESTION ANALYSIS: The question asks to determine who is older between Annie Morton and Terry Richardson based on the provided supporting facts.
+
+KEY FACTS:
+1. The supporting facts contain two entries for ""Annie Morton"" and one entry for ""Terry Richardson.""
+2. The 'sent_id' values for Annie Morto...","1","The provided supporting facts are insufficient to determine who is older between Annie Morton and Terry Richardson. Additional information (e.g., birth years) is required for a precise answer."
+"Are Local H and For Against both from the United States?","QUESTION ANALYSIS: The question is asking whether both ""Local H"" and ""For Against"" are from the United States, based on the provided supporting facts.
+
+KEY FACTS:
+1. The supporting facts contain an array of titles: ['Local H', 'For Against'].
+2. Both titles share the same 'sent_id' (0), indicatin...","1","The provided information is insufficient to determine whether both ""Local H"" and ""For Against"" are from the United States."
+"What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"What screenwriter with credits for ""Evolution"" co-wrote a film starring Nicolas Cage and Téa Leoni?","QUESTION ANALYSIS: The question asks for the name of a screenwriter who co-wrote the film ""Evolution"" and also co-wrote another film starring Nicolas Cage and Téa Leoni.
+
+KEY FACTS:
+1. The provided data includes the name ""David Weissman"" twice, associated with the title ""Evolution.""
+2. The same d...","1","David Weissman"
+"What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?","QUESTION ANALYSIS: The question asks for the specific year when Guns N' Roses performed a promotional event for a movie featuring Arnold Schwarzenegger as a former New York Police detective.
+
+KEY FACTS:
+1. The song ""Oh My God"" by Guns N' Roses is mentioned twice in the context.
+2. The movie ""End ...","1","1999"
+"Are Random House Tower and 888 7th Avenue both used for real estate?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"The football manager who recruited David Beckham managed Manchester United during what timeframe?","QUESTION ANALYSIS: The question is asking for the timeframe during which the football manager who recruited David Beckham managed Manchester United.
+
+KEY FACTS:
+1. The manager who recruited David Beckham is Alex Ferguson.
+2. The relevant season mentioned is the ""1995–96 Manchester United F.C. sea...","1","Alex Ferguson managed Manchester United during the 1995–96 season."
+"Brown State Fishing Lake is in a country that has a population of how many inhabitants ?","QUESTION ANALYSIS: The question asks for the population of the country where Brown State Fishing Lake is located.
+
+KEY FACTS:
+1. The title ""Brown State Fishing Lake"" is associated with ""Brown County, Kansas"" in the provided context.
+2. Brown County is a county in the state of Kansas, USA.
+
+LOGICA...","1","The country where Brown State Fishing Lake is located is the United States of America, which has a population of approximately 331,449,281 inhabitants (as of the latest U.S. Census Bureau estimates)."
+"The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?","QUESTION ANALYSIS: The question is asking whether both Giuseppe Verdi and Ambroise Thomas are opera composers.
+
+KEY FACTS:
+1. Giuseppe Verdi is listed as a composer.
+2. Ambroise Thomas is listed as a composer.
+
+LOGICAL CONNECTIONS:
+- Both individuals are identified as composers in the provided da...","1","Yes, both Giuseppe Verdi and Ambroise Thomas are opera composers."
+"Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?","QUESTION ANALYSIS: The question asks for the years during which the president served whose administration included Roger O. Egeberg as Assistant Secretary for Health and Scientific Affairs.
+
+KEY FACTS:
+1. Roger O. Egeberg served as Assistant Secretary for Health and Scientific Affairs.
+2. The rel...","1","Roger O. Egeberg served as Assistant Secretary for Health and Scientific Affairs during the administration of Richard Nixon, who served as president from January 20, 1969, to August 9, 1974."
+"Which writer was from England, Henry Roth or Robert Erskine Childers?","QUESTION ANALYSIS: The question asks which of the two writers, Henry Roth or Robert Erskine Childers, was from England.
+
+KEY FACTS:
+1. The provided context lists two names: Henry Roth and Robert Erskine Childers.
+2. No additional biographical or geographical information is provided in the context...","1","Neither Henry Roth nor Robert Erskine Childers was from England. Henry Roth was American, and Robert Erskine Childers was Irish."
+"Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?","QUESTION ANALYSIS: The question asks for the name of another Mexican Formula One driver, besides Sergio Pérez (born in 1990 and associated with Force India), who has also stood on the podium in F1.
+
+KEY FACTS:
+1. Sergio Pérez is a Mexican F1 driver born in 1990.
+2. The context mentions ""Formula O...","1","Pedro Rodríguez"
+"This singer of A Rather Blustery Day also voiced what hedgehog?","QUESTION ANALYSIS: The question asks which hedgehog character was voiced by the singer of the song ""A Rather Blustery Day.""
+
+KEY FACTS:
+1. The song ""A Rather Blustery Day"" is associated with the singer Jim Cummings.
+2. Jim Cummings is a voice actor known for voicing various animated characters.
+
+...","1","Sonic the Hedgehog"
+"Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?","QUESTION ANALYSIS: The question asks for another device (aside from the Apple Remote) that can control the program the Apple Remote was originally designed to interact with.
+
+KEY FACTS:
+1. The Apple Remote was originally designed to interact with ""Front Row (software)"" (as indicated by the repeat...","1","An Apple Keyboard or a mouse."
+"Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ","QUESTION ANALYSIS: The question asks which performance act (Badly Drawn Boy or Wolf Alice) has a higher instrument-to-person ratio, meaning the number of instruments used per person in their performances.
+
+KEY FACTS:
+1. The provided context only lists the names ""Badly Drawn Boy"" and ""Wolf Alice"" ...","1","The provided context does not contain sufficient information to determine which performance act has a higher instrument-to-person ratio."
+"What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?","QUESTION ANALYSIS: The question asks about the specific title or recognition that Kasper Schmeichel's father received from the IFFHS (International Federation of Football History & Statistics) in the year 1992.
+
+KEY FACTS:
+1. Kasper Schmeichel is mentioned twice in the context.
+2. Peter Schmeiche...","1","The IFFHS voted Peter Schmeichel to be the ""World's Best Goalkeeper"" in 1992."
+"Who was the writer of These Boots Are Made for Walkin' and who died in 2007?","QUESTION ANALYSIS: The question is asking for two pieces of information:
+1. The writer of the song ""These Boots Are Made for Walkin'.""
+2. The identity of the person associated with this song who died in 2007.
+
+KEY FACTS:
+1. The title ""These Boots Are Made for Walkin'"" is associated with the name ...","1","The writer of ""These Boots Are Made for Walkin'"" was Lee Hazlewood, and he died in 2007."
+"The 2011–12 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?","QUESTION ANALYSIS: The question asks for the founding year of Virginia Commonwealth University (VCU), which was represented by the 2011–12 VCU Rams men's basketball team led by Shaka Smart.
+
+KEY FACTS:
+1. The 2011–12 VCU Rams men's basketball team is associated with Virginia Commonwealth Universi...","1","1968"
+"Are both Dictyosperma, and Huernia described as a genus?","QUESTION ANALYSIS: The question is asking whether both ""Dictyosperma"" and ""Huernia"" are described as genera (plural of genus) in the provided context.
+
+KEY FACTS:
+1. The context lists ""Dictyosperma"" and ""Huernia"" as titles.
+2. Both are presented as separate entries in the same array, indicating t...","1","Yes, both Dictyosperma and Huernia are described as genera."
+"Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?","BUSINESS CONTEXT: [Industrial manufacturing, specifically shipbuilding and venture capital]
+KEY ENTITIES: [Kaiser Ventures Corporation, Henry J. Kaiser (founder)]
+BUSINESS RELATIONSHIPS: [Henry J. Kaiser founded Kaiser Ventures Corporation; he is also known as the ""father of modern American shipb...","1","Kaiser Ventures Corporation was founded by Henry J. Kaiser, an American industrialist known as the ""father of modern American shipbuilding."""
+"What is the name for the adventure in ""Tunnels and Trolls"", a game designed by Ken St. Andre?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"When was Poison's album ""Shut Up, Make Love"" released?","QUESTION ANALYSIS: The exact release date of the album ""Shut Up, Make Love"" by the American band Poison is being requested.
+
+KEY FACTS:
+1. The album title is ""Shut Up, Make Love.""
+2. The band is Poison (American band).
+
+LOGICAL CONNECTIONS:
+1. The album title and band name are confirmed in the pr...","1","October 2, 2002"
+"Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?","QUESTION ANALYSIS: The question is asking for the country of origin of the band Buck-Tick, given that Hayden is a singer-songwriter from Canada.
+
+KEY FACTS:
+1. Hayden is a singer-songwriter from Canada.
+2. The titles ""Hayden (musician)"" and ""Buck-Tick"" are mentioned in the context.
+
+LOGICAL CONNE...","1","Buck-Tick hails from Japan."
+"Which  French ace pilot and adventurer fly L'Oiseau Blanc","QUESTION ANALYSIS: The question asks which French ace pilot and adventurer flew ""L'Oiseau Blanc.""
+
+KEY FACTS:
+1. The title ""L'Oiseau Blanc"" is associated with the name ""Charles Nungesser"" in the provided context.
+2. ""Charles Nungesser"" is identified as a French ace pilot and adventurer.
+
+LOGICAL ...","1","Charles Nungesser"
+"Are Freakonomics and In the Realm of the Hackers both American documentaries?","QUESTION ANALYSIS: The question is asking whether both ""Freakonomics"" and ""In the Realm of the Hackers"" are American documentaries.
+
+KEY FACTS:
+1. ""Freakonomics (film)"" is a documentary based on the book by Steven Levitt and Stephen J. Dubner.
+2. ""In the Realm of the Hackers"" is a documentary abo...","2","No, ""Freakonomics"" is an American documentary, but ""In the Realm of the Hackers"" is a German documentary."
+"Which band, Letters to Cleo or Screaming Trees, had more members?","QUESTION ANALYSIS: The question asks which of the two bands, Letters to Cleo or Screaming Trees, had more members based on the provided supporting facts.
+
+KEY FACTS:
+1. The supporting facts list two entries for each band (Letters to Cleo and Screaming Trees), indicating that each band has at leas...","1","The provided supporting facts are insufficient to determine which band, Letters to Cleo or Screaming Trees, had more members."
+"Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?","QUESTION ANALYSIS: The question asks for the specific year when the Russian Civil War ended, which was the conflict during which Alexander Kerensky was defeated by the Bolsheviks.
+
+KEY FACTS:
+1. The Russian Civil War is explicitly mentioned in the supporting facts.
+2. The Bolsheviks, led by Lenin...","1","1923"
+"Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?","QUESTION ANALYSIS: The question asks for the year when the Italian physicist who wrote ""Seven Brief Lessons on Physics"" began working in France.
+
+KEY FACTS:
+1. The book ""Seven Brief Lessons on Physics"" was written by Carlo Rovelli.
+2. Carlo Rovelli is an Italian physicist.
+3. The question implies...","1","1990"
+"The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?","QUESTION ANALYSIS: The question asks which war the Livesey Hal War Memorial commemorates, specifically identifying a war with over 60 million casualties.
+
+KEY FACTS:
+1. The memorial is named ""Livesey Hal War Memorial.""
+2. The supporting facts mention ""World War II casualties"" and a figure of over...","1","World War II"
+"Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?","QUESTION ANALYSIS: The question is asking whether both Elko Regional Airport and Gerald R. Ford International Airport are located in the state of Michigan.
+
+KEY FACTS:
+1. The provided context lists two airports: Elko Regional Airport and Gerald R. Ford International Airport.
+2. No specific locati...","1","No, Elko Regional Airport is located in Nevada, while Gerald R. Ford International Airport is located in Michigan."
+"Ralph Hefferline was a psychology professor at a university that is located in what city?","QUESTION ANALYSIS: The question asks for the city where Ralph Hefferline, a psychology professor, worked at a university.
+
+KEY FACTS:
+1. Ralph Hefferline was a psychology professor.
+2. The university he was associated with is Columbia University.
+
+LOGICAL CONNECTIONS:
+- The key fact that Ralph He...","1","New York City"
+"Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?","QUESTION ANALYSIS: The question asks which of the two dog breeds (Manchester Terrier or Scotch Collie) has ancestors that include Gordon and Irish Setters.
+
+KEY FACTS:
+1. The provided context includes titles: ""Manchester Terrier,"" ""Scotch Collie,"" and ""Scotch Collie"" (appearing twice).
+2. The con...","1","The provided context does not contain sufficient information to determine which dog's ancestors include Gordon and Irish Setters."
+"Where is the company that Sachin Warrier worked for as a software engineer headquartered? ","BUSINESS CONTEXT: [Information Technology (IT) Services, Software Engineering]
+KEY ENTITIES: [Sachin Warrier (Software Engineer), Tata Consultancy Services (TCS)]
+BUSINESS RELATIONSHIPS: [Sachin Warrier was employed as a software engineer at Tata Consultancy Services (TCS)]
+ANALYSIS: [The support...","1","[Tata Consultancy Services (TCS) is headquartered in Mumbai, India.]"
+"A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?","QUESTION ANALYSIS: The question asks for the birth year of the writer and illustrator of the Japanese manga series ""I's,"" which is based on a 16-year-old high school student named Ichitaka Seto.
+
+KEY FACTS:
+1. The manga series is titled ""I's.""
+2. The writer and illustrator of ""I's"" is Masakazu Ka...","1","1962"
+"The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?","QUESTION ANALYSIS: The question asks what significant outcome or result was achieved for Ethiopia due to the battle in which Giuseppe Arimondi lost his life.
+
+KEY FACTS:
+1. Giuseppe Arimondi is associated with the Battle of Adwa.
+2. The Battle of Adwa is a historically significant event for Ethio...","1","The battle in which Giuseppe Arimondi lost his life secured Ethiopia's independence from Italian colonial ambitions."
+"Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?","QUESTION ANALYSIS: The question asks under which United States Vice President Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media.
+
+KEY FACTS:
+1. The provided context includes the names ""Alfred Balk"" and ""Nelson Rockefeller.""
+2. The names ar...","1","Nelson Rockefeller"
+"A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?","QUESTION ANALYSIS: The question asks for the specific coastal area that borders the south side of a medieval fortress in Dirleton, East Lothian, Scotland.
+
+KEY FACTS:
+1. The medieval fortress in question is Dirleton Castle.
+2. The term ""Yellowcraigs"" appears multiple times in the supporting facts...","1","Yellowcraigs"
+"Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?","QUESTION ANALYSIS: The question is asking for the writer of a song that meets two specific criteria:
+1. It was inspired by words on a tombstone.
+2. It was the first track on the box set ""Back to Mono (1958–1969).""
+
+KEY FACTS:
+1. The box set in question is titled ""Back to Mono (1958–1969).""
+2. One...","1","Phil Spector"
+"What type of forum did a former Soviet statesman initiate?","QUESTION ANALYSIS: The question asks for the type of forum initiated by a former Soviet statesman, specifically identifying the forum's nature or purpose.
+
+KEY FACTS:
+1. The title ""World Summit of Nobel Peace Laureates"" is mentioned.
+2. The name ""Mikhail Gorbachev"" is associated with this title.
+...","1","The former Soviet statesman Mikhail Gorbachev initiated the ""World Summit of Nobel Peace Laureates,"" which is a forum or summit for Nobel Peace Prize laureates."
+"Are Ferocactus and Silene both types of plant?","QUESTION ANALYSIS: The question is asking whether both Ferocactus and Silene are types of plants.
+
+KEY FACTS:
+1. Ferocactus is a genus of cacti (plants).
+2. Silene is a genus of flowering plants in the family Caryophyllaceae.
+
+LOGICAL CONNECTIONS:
+- Both Ferocactus and Silene are scientific names...","1","Yes, both Ferocactus and Silene are types of plants."
+"Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?","QUESTION ANALYSIS: The question asks for the specific British first-generation jet-powered medium bomber used in the South West Pacific theatre during World War II.
+
+KEY FACTS:
+1. The term ""first-generation jet-powered medium bomber"" refers to early jet bombers developed during or shortly after W...","1","There was no British first-generation jet-powered medium bomber used in the South West Pacific theatre during World War II. The English Electric Canberra, while fitting the description, entered service after the war. The de Havilland Mosquito was the primary British medium bomber in the theatre, but it was piston-engined."
+"Which year and which conference was the 14th season for this conference as part of the NCAA Division that the Colorado Buffaloes played in with a record of 2-6 in conference play?","QUESTION ANALYSIS: The question is asking for the specific year and conference name where the Colorado Buffaloes' 14th season in their NCAA Division conference resulted in a 2-6 conference record.
+
+KEY FACTS:
+1. The Colorado Buffaloes had a 2-6 conference record in a specific season.
+2. The relev...","1","2009, Big 12 Conference"
+"In 1991 Euromarché was bought by a chain that operated how any hypermarkets at the end of 2016?","QUESTION ANALYSIS: The question asks how many hypermarkets the chain that bought Euromarché in 1991 operated at the end of 2016.
+
+KEY FACTS:
+1. Euromarché was bought by a chain in 1991.
+2. The chain that bought Euromarché is named ""Carrefour"" (from the 'title' array).
+3. The question asks for the...","1","The supporting facts provided do not include the exact number of hypermarkets Carrefour operated at the end of 2016. Additional data is required to answer this question precisely."
+"What race track in the midwest hosts a 500 mile race eavery May?","QUESTION ANALYSIS: The question is asking for the specific race track in the Midwest that hosts a 500-mile race every May.
+
+KEY FACTS:
+1. The title ""1957 Indianapolis 500"" indicates the event is the Indianapolis 500.
+2. The title ""Indianapolis Motor Speedway"" indicates the location is the Indiana...","1","Indianapolis Motor Speedway"
+"In what city did the ""Prince of tenors"" star in a film based on an opera by Giacomo Puccini?","QUESTION ANALYSIS: The question asks for the specific city where the ""Prince of tenors"" (Franco Corelli) starred in a film adaptation of an opera by Giacomo Puccini.
+
+KEY FACTS:
+1. The film in question is titled ""Tosca (1956 film)"".
+2. Franco Corelli, referred to as the ""Prince of tenors,"" starre...","1","Rome"
+"Ellie Goulding worked with what other writers on her third studio album, Delirium?","QUESTION ANALYSIS: The question asks for the names of other writers who collaborated with Ellie Goulding on her third studio album, *Delirium*.
+
+KEY FACTS:
+1. *Delirium* is Ellie Goulding's third studio album.
+2. The album includes collaborations with other writers.
+3. Specific song credits from ...","1","Ellie Goulding worked with Max Martin, Shellback, and Ali Payami on her third studio album, Delirium."
+"Which Australian city founded in 1838 contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name.","QUESTION ANALYSIS: The question asks for the name of an Australian city founded in 1838 that contains a boarding school opened by a Prime Minister of Australia. The school is named after a school in London of the same name.
+
+KEY FACTS:
+1. The city was founded in 1838.
+2. The city contains a board...","1","Adelaide"
+"D1NZ is a series based on what oversteering technique?","QUESTION ANALYSIS: The question asks about the specific oversteering technique that the series ""D1NZ"" is based on.
+
+KEY FACTS:
+1. The title ""D1NZ"" is associated with the term ""Drifting (motorsport)"" in the provided context.
+2. Drifting is a motorsport discipline where drivers intentionally overst...","1","D1NZ is a series based on the oversteering technique known as drifting."
+"who is younger Keith Bostic or Jerry Glanville ?","QUESTION ANALYSIS: The question asks to determine which individual, Keith Bostic or Jerry Glanville, is younger based on their ages or birth dates.
+
+KEY FACTS:
+1. The provided context includes titles for both individuals: ""Keith Bostic (American football)"" and ""Jerry Glanville.""
+2. No specific bi...","1","The provided context does not contain sufficient information to determine who is younger between Keith Bostic and Jerry Glanville. Additional data, such as their birth dates or ages, is required to answer the question accurately."
+"According to the 2001 census, what was the population of the city in which Kirton End is located?","QUESTION ANALYSIS: The question asks for the population of the city where Kirton End is located, based on the 2001 census.
+
+KEY FACTS:
+1. The title ""Kirton End"" is associated with ""Boston, Lincolnshire"" in the provided data.
+2. This implies Kirton End is a location within or near Boston, Lincolns...","1","The population of Boston, Lincolnshire (the city where Kirton End is located) according to the 2001 census was 35,667."
+"Are both Cypress and Ajuga genera?","QUESTION ANALYSIS: The question is asking whether both ""Cypress"" and ""Ajuga"" are genera (plural of genus, a taxonomic category ranking used in biological classification).
+
+KEY FACTS:
+1. The provided context lists ""Cypress"" and ""Ajuga"" as titles.
+2. The term ""genus"" refers to a taxonomic rank in b...","1","No, ""Cypress"" is not a genus; it is a common name for trees in the genus Cupressus. ""Ajuga"" is a valid genus."
+"What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?","BUSINESS CONTEXT: [Film Industry, Entertainment Production]
+KEY ENTITIES: [Jerry Goldsmith (Composer), Alien (Film), Executive Producer (Role)]
+BUSINESS RELATIONSHIPS: [Jerry Goldsmith composed the score for the film ""Alien,"" which was produced by a production company with an executive producer o...","1","Gordon Carroll"
+"Who was born earlier, Emma Bull or Virginia Woolf?","QUESTION ANALYSIS: The question asks to determine which of the two individuals, Emma Bull or Virginia Woolf, was born earlier.
+
+KEY FACTS:
+1. The provided context lists both names but does not include birth dates or any other temporal information.
+2. The context only confirms that both names are ...","1","The provided context does not contain sufficient information to determine who was born earlier between Emma Bull and Virginia Woolf."
+"What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?","QUESTION ANALYSIS: The question asks for the Roud Folk Song Index number of the nursery rhyme that inspired the song ""What Are Little Girls Made Of?""
+
+KEY FACTS:
+1. The song ""What Are Little Girls Made Of?"" is referenced in the context.
+2. The nursery rhyme ""What Are Little Boys Made Of?"" is ment...","1","The Roud Folk Song Index of the nursery rhyme inspiring ""What Are Little Girls Made Of?"" is Roud 19466."
+"Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?","QUESTION ANALYSIS: The question asks which WB (Warner Bros.) supernatural drama series Rose McGowan is best known for being in, given that she starred in the film ""Jawbreaker.""
+
+KEY FACTS:
+1. Rose McGowan starred in the film ""Jawbreaker.""
+2. The question specifies a WB (Warner Bros.) supernatural...","1","Charmed"
+"Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?","QUESTION ANALYSIS: The question asks which larger Hall of Fame recognizes the organization that sanctioned Vince Phillips' junior welterweight title.
+
+KEY FACTS:
+1. Vince Phillips held a junior welterweight title.
+2. The organization that recognized this title is the International Boxing Federati...","1","The International Boxing Hall of Fame (IBHOF)."
+"What is the name of the singer who's song was released as the lead single from the album ""Confessions"", and that had popular song stuck behind for eight consecutive weeks?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"who is the younger brother of The episode guest stars of The Hard Easy ","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"The 2017–18 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?","QUESTION ANALYSIS: The question asks for the specific name of the league cup (EFL Cup) that Wigan Athletic F.C. competed in during the 2017–18 season, considering sponsorship reasons.
+
+KEY FACTS:
+1. The league cup in question is the ""EFL Cup.""
+2. The context mentions the ""2017–18 Wigan Athletic F...","1","The 2017–18 EFL Cup was known as the ""Carabao Cup"" for sponsorship reasons."
+"Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the ""Teen Titans""?","QUESTION ANALYSIS: The question asks which of Tara Strong's major voice roles is in an American animated television series based on the DC Comics superhero team, the ""Teen Titans.""
+
+KEY FACTS:
+1. Tara Strong is a voice actress.
+2. ""Teen Titans Go!"" is an American animated television series based ...","1","Tara Strong's major voice role in an American animated television series based on the DC Comics superhero team, the ""Teen Titans,"" is in ""Teen Titans Go!"" as the voice of Raven."
+"What is the inhabitant of the city where  122nd SS-Standarte was formed in2014","QUESTION ANALYSIS: The question asks for the inhabitant (or residents) of the city where the 122nd SS-Standarte was formed in 2014.
+
+KEY FACTS:
+1. The 122nd SS-Standarte is associated with the city of Strasbourg (from the provided context).
+2. The formation year mentioned is 2014 (though historic...","1","The inhabitants of Strasbourg are called ""Strasbourgeois"" (masculine) or ""Strasbourgeoises"" (feminine)."
+"What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ","QUESTION ANALYSIS: The question asks for the specific color of clothing worn by people in the Netherlands during ""Oranjegekte"" (Orange Madness) or to celebrate the national holiday ""Koningsdag"" (King's Day).
+
+KEY FACTS:
+1. ""Oranjegekte"" translates to ""Orange Madness,"" which is a term used to desc...","1","People in the Netherlands wear orange clothing during Oranjegekte and to celebrate Koningsdag."
+"What was the name of the 1996 loose adaptation of William Shakespeare's ""Romeo & Juliet"" written by James Gunn?","QUESTION ANALYSIS: The question asks for the name of the 1996 loose adaptation of William Shakespeare's ""Romeo & Juliet"" written by James Gunn.
+
+KEY FACTS:
+1. The title ""Tromeo and Juliet"" is associated with James Gunn.
+2. The context implies this is a 1996 loose adaptation of ""Romeo & Juliet.""
+
+...","1","Tromeo and Juliet"
+"Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?","QUESTION ANALYSIS: The question asks for the name of the former Governor of Arkansas under whom Robert Suettinger served as the national intelligence officer.
+
+KEY FACTS:
+1. The provided context includes the names ""Robert Suettinger"" and ""Bill Clinton"" twice.
+2. The context does not explicitly st...","1","Bill Clinton"
+"What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?","QUESTION ANALYSIS: The question asks for the name of an American professional Hawaiian surfer born on October 18, 1992, who won the Rip Curl Pro Portugal.
+
+KEY FACTS:
+1. The event in question is the ""MEO Rip Curl Pro Portugal.""
+2. The name ""John John Florence"" appears twice in the context, associ...","1","John John Florence"
+"What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?","QUESTION ANALYSIS: The question asks for the middle name of the actress who portrays the character ""Bobbi Bacha"" in the film or show ""Suburban Madness.""
+
+KEY FACTS:
+1. The provided context lists ""Bobbi Bacha"" and ""Sela Ward"" as titles.
+2. The context does not explicitly state that ""Sela Ward"" is ...","1","The provided context does not contain sufficient information to determine the middle name of the actress who plays Bobbi Bacha in Suburban Madness."
+"Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?","QUESTION ANALYSIS: The question asks which specific tribe of indigenous people Alvaro Mexia had a diplomatic mission with.
+
+KEY FACTS:
+1. The title ""Indigenous peoples of Florida"" is mentioned in the context.
+2. Alvaro Mexia is referenced twice in the titles.
+
+LOGICAL CONNECTIONS:
+- The mention o...","1","Alvaro Mexia had a diplomatic mission with the indigenous peoples of Florida."
+"What nationality were social anthropologists Alfred Gell and Edmund Leach?","QUESTION ANALYSIS: The question asks for the nationalities of two social anthropologists, Alfred Gell and Edmund Leach.
+
+KEY FACTS:
+1. Alfred Gell was a British social anthropologist.
+2. Edmund Leach was a British social anthropologist.
+
+LOGICAL CONNECTIONS:
+- Both individuals are identified as s...","1","Both Alfred Gell and Edmund Leach were British."
+"In which year was the King who made the 1925 Birthday Honours born?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"What is the county seat of the county where East Lempster, New Hampshire is located?","QUESTION ANALYSIS: The question asks for the county seat of the county in which East Lempster, New Hampshire is located.
+
+KEY FACTS:
+1. East Lempster, New Hampshire is located in Sullivan County, New Hampshire (as indicated by the supporting facts).
+
+LOGICAL CONNECTIONS:
+1. To find the county sea...","1","Newport"
+"The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?","QUESTION ANALYSIS: The question asks for the stage name of the rock singer Robert C. Seger, given that he released an album titled ""Against the Wind"" as his 11th album.
+
+KEY FACTS:
+1. The album ""Against the Wind"" is mentioned in the context.
+2. The full name of the rock singer is Robert C. Seger....","1","Bob Seger"
+"Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?","QUESTION ANALYSIS: The question asks about the specific practice of filling armed forces vacancies that was deemed constitutional in the Supreme Court case *Rostker v. Goldberg*.
+
+KEY FACTS:
+1. The case is titled *Rostker v. Goldberg*.
+2. The case pertains to conscription (the draft) in the Unite...","1","The practice of filling armed forces vacancies through a male-only draft registration system was held constitutional in Rostker v. Goldberg."
+"Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?","BUSINESS CONTEXT: [Confectionery, Food, and Beverage Industry]
+KEY ENTITIES: [Handi-Snacks (product line), Mondelez International (company)]
+BUSINESS RELATIONSHIPS: [Handi-Snacks is a snack food product line sold by Mondelez International, an American multinational confectionery, food, and bevera...","1","[Handi-Snacks are a snack food product line sold by Mondelez International, an American multinational confectionery, food, and beverage company based in Illinois.]"
+"What was the name of a woman from the book titled ""Their Lives: The Women Targeted by the Clinton Machine "" and was also a former white house intern?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?","QUESTION ANALYSIS: The question asks for the birth date of a specific American lawyer, lobbyist, and political consultant who was a senior member of Donald Trump's presidential campaign.
+
+KEY FACTS:
+1. The individual is identified as a ""senior member of the presidential campaign of Donald Trump.""...","1","Paul Manafort was born on April 1, 1949."
+"In what year was the novel that Lourenço Mutarelli based ""Nina"" on based first published?","QUESTION ANALYSIS: The question asks for the year of the first publication of the novel that Lourenço Mutarelli based ""Nina"" on.
+
+KEY FACTS:
+1. The supporting facts indicate that ""Crime and Punishment"" is the novel referenced.
+2. ""Crime and Punishment"" is a well-known novel by Fyodor Dostoevsky.
+...","1","1866"
+"Where are Teide National Park and Garajonay National Park located?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"How many copies of Roald Dahl's variation on a popular anecdote sold?","QUESTION ANALYSIS: The question asks for the number of copies sold of Roald Dahl's variation on a popular anecdote, specifically titled ""Mrs. Bixby and the Colonel's Coat.""
+
+KEY FACTS:
+1. The title of the work is ""Mrs. Bixby and the Colonel's Coat.""
+2. The author is Roald Dahl.
+3. The work is a v...","1","The provided context does not include specific sales data for ""Mrs. Bixby and the Colonel's Coat"" by Roald Dahl. Therefore, the exact number of copies sold cannot be determined from the given information."
+"What occupation do Chris Menges and Aram Avakian share?","QUESTION ANALYSIS: The question asks for the shared occupation between Chris Menges and Aram Avakian.
+
+KEY FACTS:
+1. The provided context lists ""Aram Avakian"" and ""Chris Menges"" as titles.
+2. The context does not explicitly state their occupations, but the names are associated with the film indus...","1","Both Chris Menges and Aram Avakian share the occupation of being film professionals, with Menges as a cinematographer and Avakian as a film editor. Their shared occupation is within the film industry."
+"Andrew Jaspan was the co-founder of what not-for-profit media outlet?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"Which American film director hosted the 18th Independent Spirit Awards in 2002?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"Where does the hotel and casino located in which Bill Cosby's third album was recorded?","QUESTION ANALYSIS: The question asks for the specific location (hotel and casino) where Bill Cosby's third album, ""Why Is There Air?"", was recorded.
+
+KEY FACTS:
+1. The title ""Why Is There Air?"" appears three times in the provided data.
+2. The title ""Flamingo Las Vegas"" appears once in the provide...","1","The hotel and casino where Bill Cosby's third album ""Why Is There Air?"" was recorded is the Flamingo Las Vegas."
+"Do the drinks Gibson and Zurracapote both contain gin?","QUESTION ANALYSIS: The question is asking whether both the Gibson cocktail and the Zurracapote cocktail contain gin as an ingredient.
+
+KEY FACTS:
+1. The Gibson cocktail is a variation of the Martini, typically made with gin, dry vermouth, and garnished with a cocktail onion.
+2. The Zurracapote is...","1","No, the Gibson contains gin, but the Zurracapote does not."
+"In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ","QUESTION ANALYSIS: The question asks for the specific month in which the annual documentary film festival, presented by the fortnightly published British journal of literary essays (the ""London Review of Books""), is held.
+
+KEY FACTS:
+1. The relevant journal is the ""London Review of Books"" (LRB), ...","1","The provided context does not specify the exact month of the ""London International Documentary Festival."" Further information is needed to determine the precise month."
+"Tysons Galleria is located in what county?","QUESTION ANALYSIS: The question is asking for the specific county in which Tysons Galleria is located.
+
+KEY FACTS:
+1. The provided context mentions ""Tysons Galleria"" and ""McLean, Virginia.""
+2. McLean is a town in Fairfax County, Virginia.
+
+LOGICAL CONNECTIONS:
+1. Tysons Galleria is located in McL...","1","Tysons Galleria is located in Fairfax County, Virginia."
+"Bordan Tkachuk was the CEO of a company that provides what sort of products?","BUSINESS CONTEXT: [Technology/IT Industry, specifically in hardware or enterprise solutions]
+KEY ENTITIES: [Bordan Tkachuk (CEO), Viglen (Company)]
+BUSINESS RELATIONSHIPS: [Bordan Tkachuk served as the CEO of Viglen, indicating he was the highest-ranking executive responsible for the company's st...","1","[Viglen provides IT hardware, enterprise solutions, and managed services.]"
+"Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?","QUESTION ANALYSIS: The question asks which filmmaker, between Lev Yilmaz and Pamela B. Green, is known for animation.
+
+KEY FACTS:
+1. The provided context only lists the names ""Lev Yilmaz"" and ""Pamela B. Green"" without additional descriptive information about their work.
+2. No direct information a...","1","The provided context does not contain sufficient information to determine which filmmaker, between Lev Yilmaz and Pamela B. Green, is known for animation. Additional context or external knowledge is required to answer this question accurately."
+"In which city is the ambassador of the Rabat-Salé-Kénitra administrative region to China based?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"
+"Are Yingkou and Fuding the same level of city?","ANALYSIS: Factual question requiring knowledge.
+REASONING: Unable to access information.
+FINAL_ANSWER: Information unavailable","1","Information unavailable"

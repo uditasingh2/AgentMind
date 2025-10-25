@@ -1,0 +1,3 @@
+id,question,answer,reasoning,confidence,domain
+sample_1,What is 2 + 2?,4,Addition operation,0.95,mathematical
+sample_2,What is the capital of France?,Paris,Geographical knowledge,0.92,procedural
